@@ -1,0 +1,32 @@
+Dec 11 23:34:10 host systemd[pid]: Starting p751-fan.service - Clevo P751DM2 independent fan boost curves...
+Dec 11 23:34:10 host python3[pid]: Sensors validated ([63.0, 48.0], [2269, 2101], [82, 76])
+Dec 11 23:34:10 host python3[pid]: temps=[63.0, 48.0] rpm=[2269, 2101] pwm=[82, 76] requested=[127, 0]
+Dec 11 23:34:10 host systemd[pid]: Started p751-fan.service - Clevo P751DM2 independent fan boost curves.
+Dec 11 23:34:11 host python3[pid]: temps=[48.0, 48.0] rpm=[2267, 2103] pwm=[127, 76] requested=[0, 0]
+Dec 11 23:34:12 host python3[pid]: temps=[67.0, 47.0] rpm=[3322, 2103] pwm=[77, 76] requested=[145, 0]
+Dec 11 23:34:13 host python3[pid]: temps=[70.0, 47.0] rpm=[2178, 2103] pwm=[145, 76] requested=[158, 0]
+Dec 11 23:34:16 host python3[pid]: temps=[47.0, 47.0] rpm=[3956, 2101] pwm=[158, 76] requested=[0, 0]
+Dec 11 23:34:59 host python3[pid]: temps=[68.0, 47.0] rpm=[1996, 2101] pwm=[72, 76] requested=[149, 0]
+Dec 11 23:35:00 host python3[pid]: temps=[70.0, 47.0] rpm=[3673, 2103] pwm=[149, 76] requested=[158, 0]
+Dec 11 23:35:01 host python3[pid]: temps=[72.0, 47.0] rpm=[3934, 2101] pwm=[158, 76] requested=[168, 0]
+Dec 11 23:35:03 host python3[pid]: temps=[73.0, 47.0] rpm=[4138, 2103] pwm=[168, 76] requested=[173, 0]
+Dec 11 23:35:09 host python3[pid]: temps=[75.0, 47.0] rpm=[4227, 2103] pwm=[173, 76] requested=[184, 0]
+Dec 11 23:35:11 host python3[pid]: temps=[77.0, 47.0] rpm=[4373, 2105] pwm=[184, 76] requested=[194, 0]
+Dec 11 23:35:12 host python3[pid]: temps=[78.0, 47.0] rpm=[4558, 2103] pwm=[194, 76] requested=[199, 0]
+Dec 11 23:35:14 host python3[pid]: temps=[79.0, 47.0] rpm=[4637, 2107] pwm=[199, 76] requested=[204, 0]
+Dec 11 23:35:18 host python3[pid]: temps=[80.0, 47.0] rpm=[4707, 2103] pwm=[204, 76] requested=[209, 0]
+Dec 11 23:35:37 host python3[pid]: temps=[82.0, 49.0] rpm=[4780, 2372] pwm=[209, 87] requested=[221, 0]
+Dec 11 23:35:55 host python3[pid]: temps=[53.0, 50.0] rpm=[4956, 2398] pwm=[221, 87] requested=[0, 0]
+Dec 11 23:39:56 host systemd[pid]: Stopping p751-fan.service - Clevo P751DM2 independent fan boost curves...
+Dec 11 23:39:56 host systemd[pid]: p751-fan.service: Deactivated successfully.
+Dec 11 23:39:56 host systemd[pid]: Stopped p751-fan.service - Clevo P751DM2 independent fan boost curves.
+Dec 11 23:39:56 host systemd[pid]: Started p751-temperature-test.service - [systemd-run] /usr/bin/python3 -I -u /usr/local/lib/p751-fan/control.py.
+Dec 11 23:39:56 host python3[pid]: Sensors validated ([43.0, 47.0], [2000, 2393], [72, 87])
+Dec 11 23:39:56 host python3[pid]: temps=[43.0, 47.0] rpm=[2000, 2393] pwm=[72, 87] requested=[0, 135]
+Dec 11 23:40:05 host python3[pid]: temps=[43.0, 46.0] rpm=[2000, 3494] pwm=[72, 135] requested=[0, 0]
+Dec 11 23:40:12 host systemd[pid]: Stopping p751-temperature-test.service - [systemd-run] /usr/bin/python3 -I -u /usr/local/lib/p751-fan/control.py...
+Dec 11 23:40:12 host systemd[pid]: p751-temperature-test.service: Deactivated successfully.
+Dec 11 23:40:12 host systemd[pid]: Stopped p751-temperature-test.service - [systemd-run] /usr/bin/python3 -I -u /usr/local/lib/p751-fan/control.py.
+Dec 11 23:40:12 host systemd[pid]: Starting p751-fan.service - Clevo P751DM2 independent fan boost curves...
+Dec 11 23:40:12 host python3[pid]: Sensors validated ([43.0, 46.0], [2002, 1810], [72, 65])
+Dec 11 23:40:12 host systemd[pid]: Started p751-fan.service - Clevo P751DM2 independent fan boost curves.

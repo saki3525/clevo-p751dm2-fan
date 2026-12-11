@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve original deployed source and raw sample bytes for audit.
+clevo_p751dm2_fan.c -text
+test-20261211/samples.csv -text

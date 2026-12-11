@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+# Keep the enrolled module key scoped to this specific DKMS package.
+ko=$(realpath -e "$4")
+kernel=$(modinfo -F vermagic "$ko" | cut -d' ' -f1)
+case "$kernel" in ''|*/*|*..*) exit 1;; esac
+tool="/lib/modules/$kernel/build/scripts/sign-file"
+case "$ko" in
+  /var/lib/dkms/clevo-p751dm2/*/build/clevo_p751dm2_fan.ko)
+    test "$(modinfo -F name "$ko")" = clevo_p751dm2_fan
+    exec "$tool" "$1" /root/p751-fan/module.key /root/p751-fan/module.der "$ko";;
+  *) exec "$tool" "$@";;
+esac

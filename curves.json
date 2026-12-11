@@ -1,0 +1,4 @@
+{
+  "cpu": {"enabled": true, "release_c": 55, "points": [[62, 48], [70, 62], [80, 82], [88, 100]]},
+  "gpu": {"enabled": true, "release_c": 50, "points": [[56, 53], [65, 65], [75, 85], [82, 100]]}
+}

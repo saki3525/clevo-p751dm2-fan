@@ -1,0 +1,25 @@
+[Unit]
+Description=Clevo P751DM2 independent fan boost curves
+After=systemd-modules-load.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=notify
+WatchdogSec=12
+WatchdogSignal=SIGKILL
+TimeoutStartSec=15
+ExecStartPre=+/usr/sbin/modprobe clevo_p751dm2_fan
+ExecStart=/usr/bin/python3 -I -u /usr/local/lib/p751-fan/control.py
+ExecStopPost=/usr/bin/python3 -I /usr/local/lib/p751-fan/control.py --auto
+Restart=on-failure
+RestartSec=15
+TimeoutStopSec=4
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+CapabilityBoundingSet=CAP_SYS_ADMIN
+RestrictAddressFamilies=AF_UNIX
+
+[Install]
+WantedBy=multi-user.target
